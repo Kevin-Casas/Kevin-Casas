@@ -1,7 +1,7 @@
 <div align="center">
 
 # Kevin Casas
-### Desarrollador Junior | Tecnico Universitario en Informática
+### Desarrollador de software junior | Tecnico Universitario en Informática
 
 </div>
 
@@ -15,7 +15,6 @@
   ],
   aprendiendoActualmente: [
     "Linux",
-    "Docker avanzado",
     "Kubernetes"
   ],
   disponibilidad: [
