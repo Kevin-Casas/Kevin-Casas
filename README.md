@@ -1,7 +1,7 @@
 <div align="center">
 
 # Kevin Casas
-### Desarrollador de software | Tecnico Universitario en Informática
+### Desarrollador de software | Técnico Universitario en Informática
 
 </div>
 
